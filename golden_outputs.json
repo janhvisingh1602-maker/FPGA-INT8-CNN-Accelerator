@@ -1,0 +1,1802 @@
+[
+  {
+    "test_index": 1,
+    "filename": "test_image_001.txt",
+    "true_label": 7,
+    "golden_predicted_label": 5,
+    "logits": [
+      -18079,
+      -18909,
+      -15359,
+      -30743,
+      -7007,
+      1037,
+      -2265,
+      -28590,
+      -18820,
+      -22290
+    ]
+  },
+  {
+    "test_index": 2,
+    "filename": "test_image_002.txt",
+    "true_label": 2,
+    "golden_predicted_label": 5,
+    "logits": [
+      -15412,
+      -24116,
+      -11041,
+      -16773,
+      -34820,
+      4212,
+      -21569,
+      -1920,
+      -5612,
+      -4510
+    ]
+  },
+  {
+    "test_index": 3,
+    "filename": "test_image_003.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -6903,
+      -15988,
+      -15994,
+      -18170,
+      -15262,
+      -28554,
+      -8869,
+      -24907,
+      -4342,
+      -7050
+    ]
+  },
+  {
+    "test_index": 4,
+    "filename": "test_image_004.txt",
+    "true_label": 0,
+    "golden_predicted_label": 7,
+    "logits": [
+      2622,
+      -7987,
+      262,
+      -15503,
+      -42567,
+      -20934,
+      -27919,
+      4938,
+      -5358,
+      -17845
+    ]
+  },
+  {
+    "test_index": 5,
+    "filename": "test_image_005.txt",
+    "true_label": 4,
+    "golden_predicted_label": 8,
+    "logits": [
+      -2331,
+      -23989,
+      8517,
+      -6359,
+      -30502,
+      -35412,
+      -20045,
+      -1158,
+      19788,
+      -11114
+    ]
+  },
+  {
+    "test_index": 6,
+    "filename": "test_image_006.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -6903,
+      -15988,
+      -15994,
+      -18170,
+      -15262,
+      -28554,
+      -8869,
+      -24907,
+      -4342,
+      -7050
+    ]
+  },
+  {
+    "test_index": 7,
+    "filename": "test_image_007.txt",
+    "true_label": 4,
+    "golden_predicted_label": 5,
+    "logits": [
+      -18677,
+      -34107,
+      -1839,
+      -8520,
+      -19096,
+      3839,
+      -21208,
+      -9442,
+      -5792,
+      -22499
+    ]
+  },
+  {
+    "test_index": 8,
+    "filename": "test_image_008.txt",
+    "true_label": 9,
+    "golden_predicted_label": 7,
+    "logits": [
+      -16809,
+      -5955,
+      -7231,
+      -19948,
+      -2943,
+      -27411,
+      6752,
+      12050,
+      -9803,
+      -9082
+    ]
+  },
+  {
+    "test_index": 9,
+    "filename": "test_image_009.txt",
+    "true_label": 5,
+    "golden_predicted_label": 7,
+    "logits": [
+      6178,
+      -28561,
+      -1008,
+      -25282,
+      -23644,
+      -21315,
+      -21061,
+      14463,
+      7469,
+      -14162
+    ]
+  },
+  {
+    "test_index": 10,
+    "filename": "test_image_010.txt",
+    "true_label": 9,
+    "golden_predicted_label": 2,
+    "logits": [
+      -12745,
+      -1510,
+      -627,
+      -23250,
+      -20723,
+      -18775,
+      -23855,
+      -12969,
+      -12724,
+      -22290
+    ]
+  },
+  {
+    "test_index": 11,
+    "filename": "test_image_011.txt",
+    "true_label": 0,
+    "golden_predicted_label": 0,
+    "logits": [
+      12655,
+      -11162,
+      -3421,
+      -29981,
+      -27962,
+      -26776,
+      -19156,
+      4430,
+      -15899,
+      -15813
+    ]
+  },
+  {
+    "test_index": 12,
+    "filename": "test_image_012.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      -5633,
+      -14464,
+      9660,
+      -390,
+      -34947,
+      -27919,
+      -19791,
+      -1539,
+      611,
+      -28767
+    ]
+  },
+  {
+    "test_index": 13,
+    "filename": "test_image_013.txt",
+    "true_label": 9,
+    "golden_predicted_label": 8,
+    "logits": [
+      -13761,
+      -23735,
+      -5707,
+      -18932,
+      -12849,
+      -19029,
+      -6710,
+      -26431,
+      4929,
+      -19750
+    ]
+  },
+  {
+    "test_index": 14,
+    "filename": "test_image_014.txt",
+    "true_label": 0,
+    "golden_predicted_label": 7,
+    "logits": [
+      6305,
+      -10273,
+      -4183,
+      -19186,
+      -37233,
+      -24998,
+      -36047,
+      13701,
+      -11454,
+      -16702
+    ]
+  },
+  {
+    "test_index": 15,
+    "filename": "test_image_015.txt",
+    "true_label": 1,
+    "golden_predicted_label": 9,
+    "logits": [
+      -13253,
+      -13448,
+      -20947,
+      -10296,
+      -3959,
+      -31856,
+      -8361,
+      -18176,
+      -12343,
+      5269
+    ]
+  },
+  {
+    "test_index": 16,
+    "filename": "test_image_016.txt",
+    "true_label": 5,
+    "golden_predicted_label": 1,
+    "logits": [
+      -3093,
+      2046,
+      -1135,
+      -14868,
+      -33423,
+      -33634,
+      -28046,
+      239,
+      -2310,
+      -5907
+    ]
+  },
+  {
+    "test_index": 17,
+    "filename": "test_image_017.txt",
+    "true_label": 9,
+    "golden_predicted_label": 8,
+    "logits": [
+      -3347,
+      -29450,
+      2040,
+      -10042,
+      -19580,
+      -18521,
+      -8869,
+      -19319,
+      12549,
+      -22798
+    ]
+  },
+  {
+    "test_index": 18,
+    "filename": "test_image_018.txt",
+    "true_label": 7,
+    "golden_predicted_label": 8,
+    "logits": [
+      -4998,
+      -21957,
+      -11422,
+      -14487,
+      -32280,
+      -12552,
+      -11663,
+      -13223,
+      -405,
+      -8447
+    ]
+  },
+  {
+    "test_index": 19,
+    "filename": "test_image_019.txt",
+    "true_label": 3,
+    "golden_predicted_label": 8,
+    "logits": [
+      -28112,
+      -32625,
+      389,
+      -3565,
+      -13865,
+      -13187,
+      -20426,
+      -6619,
+      1754,
+      -1462
+    ]
+  },
+  {
+    "test_index": 20,
+    "filename": "test_image_020.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -10713,
+      -14464,
+      12073,
+      -20456,
+      -22120,
+      -21696,
+      -15219,
+      -5603,
+      -2437,
+      -26608
+    ]
+  },
+  {
+    "test_index": 21,
+    "filename": "test_image_021.txt",
+    "true_label": 9,
+    "golden_predicted_label": 1,
+    "logits": [
+      -23286,
+      7253,
+      -9263,
+      -4073,
+      -31010,
+      -16997,
+      -14203,
+      -15636,
+      -2310,
+      -26354
+    ]
+  },
+  {
+    "test_index": 22,
+    "filename": "test_image_022.txt",
+    "true_label": 6,
+    "golden_predicted_label": 7,
+    "logits": [
+      -4109,
+      -14464,
+      -7866,
+      -5851,
+      -37741,
+      -24236,
+      -40111,
+      5192,
+      5056,
+      -4256
+    ]
+  },
+  {
+    "test_index": 23,
+    "filename": "test_image_023.txt",
+    "true_label": 6,
+    "golden_predicted_label": 8,
+    "logits": [
+      -10078,
+      -6971,
+      9660,
+      -9153,
+      -35455,
+      -30205,
+      -1884,
+      -9159,
+      14962,
+      -27370
+    ]
+  },
+  {
+    "test_index": 24,
+    "filename": "test_image_024.txt",
+    "true_label": 5,
+    "golden_predicted_label": 7,
+    "logits": [
+      -1569,
+      -2272,
+      -4818,
+      -20583,
+      -30756,
+      -33761,
+      -32618,
+      11034,
+      -9422,
+      -6796
+    ]
+  },
+  {
+    "test_index": 25,
+    "filename": "test_image_025.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      11766,
+      -16369,
+      11946,
+      -20329,
+      -24152,
+      -26903,
+      -12298,
+      -11953,
+      6326,
+      -29783
+    ]
+  },
+  {
+    "test_index": 26,
+    "filename": "test_image_026.txt",
+    "true_label": 0,
+    "golden_predicted_label": 2,
+    "logits": [
+      -4871,
+      -35927,
+      15756,
+      -12455,
+      -16405,
+      -15727,
+      -17124,
+      1128,
+      -9041,
+      -22036
+    ]
+  },
+  {
+    "test_index": 27,
+    "filename": "test_image_027.txt",
+    "true_label": 7,
+    "golden_predicted_label": 5,
+    "logits": [
+      -8808,
+      -12686,
+      -10152,
+      -27949,
+      -19961,
+      1418,
+      -21061,
+      -10302,
+      -16534,
+      -25465
+    ]
+  },
+  {
+    "test_index": 28,
+    "filename": "test_image_028.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -14269,
+      -6336,
+      16264,
+      -26806,
+      -20850,
+      -27030,
+      -27665,
+      -2936,
+      -7263,
+      -35625
+    ]
+  },
+  {
+    "test_index": 29,
+    "filename": "test_image_029.txt",
+    "true_label": 0,
+    "golden_predicted_label": 8,
+    "logits": [
+      -934,
+      -7098,
+      -4564,
+      -10296,
+      -45869,
+      -20299,
+      -27411,
+      -8651,
+      3024,
+      -17718
+    ]
+  },
+  {
+    "test_index": 30,
+    "filename": "test_image_030.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -19730,
+      -12940,
+      -16248,
+      -7248,
+      -28978,
+      -22331,
+      -26395,
+      -9540,
+      1119,
+      -1462
+    ]
+  },
+  {
+    "test_index": 31,
+    "filename": "test_image_031.txt",
+    "true_label": 3,
+    "golden_predicted_label": 7,
+    "logits": [
+      -16428,
+      -21703,
+      -26408,
+      -18678,
+      -20088,
+      -5821,
+      -15854,
+      -1539,
+      -7517,
+      -4764
+    ]
+  },
+  {
+    "test_index": 32,
+    "filename": "test_image_032.txt",
+    "true_label": 1,
+    "golden_predicted_label": 9,
+    "logits": [
+      -9316,
+      -14210,
+      -19931,
+      -13725,
+      -18945,
+      -26268,
+      -10266,
+      -17033,
+      -2437,
+      -1970
+    ]
+  },
+  {
+    "test_index": 33,
+    "filename": "test_image_033.txt",
+    "true_label": 3,
+    "golden_predicted_label": 7,
+    "logits": [
+      -11221,
+      -17512,
+      -25773,
+      -26171,
+      -22120,
+      -8234,
+      -27411,
+      6081,
+      -11200,
+      -4510
+    ]
+  },
+  {
+    "test_index": 34,
+    "filename": "test_image_034.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -8935,
+      5983,
+      23884,
+      -27949,
+      -24025,
+      -29570,
+      -38079,
+      -1539,
+      -25170,
+      -53786
+    ]
+  },
+  {
+    "test_index": 35,
+    "filename": "test_image_035.txt",
+    "true_label": 7,
+    "golden_predicted_label": 1,
+    "logits": [
+      -12872,
+      -621,
+      -24630,
+      -13217,
+      -19453,
+      -32872,
+      -3027,
+      -14620,
+      -2437,
+      -10987
+    ]
+  },
+  {
+    "test_index": 36,
+    "filename": "test_image_036.txt",
+    "true_label": 2,
+    "golden_predicted_label": 7,
+    "logits": [
+      82,
+      -14718,
+      6612,
+      -13852,
+      -47139,
+      -12552,
+      -48366,
+      7478,
+      -18312,
+      -14924
+    ]
+  },
+  {
+    "test_index": 37,
+    "filename": "test_image_037.txt",
+    "true_label": 7,
+    "golden_predicted_label": 6,
+    "logits": [
+      -7792,
+      -23989,
+      -25011,
+      -23758,
+      -12214,
+      -10393,
+      7514,
+      -26050,
+      -2818,
+      -9717
+    ]
+  },
+  {
+    "test_index": 38,
+    "filename": "test_image_038.txt",
+    "true_label": 1,
+    "golden_predicted_label": 9,
+    "logits": [
+      -13253,
+      -13448,
+      -20947,
+      -10296,
+      -3959,
+      -31856,
+      -8361,
+      -18176,
+      -12343,
+      5269
+    ]
+  },
+  {
+    "test_index": 39,
+    "filename": "test_image_039.txt",
+    "true_label": 2,
+    "golden_predicted_label": 7,
+    "logits": [
+      -3601,
+      -21322,
+      -2151,
+      -17916,
+      -43075,
+      -7345,
+      -33380,
+      11923,
+      -10565,
+      -5780
+    ]
+  },
+  {
+    "test_index": 40,
+    "filename": "test_image_040.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -17317,
+      -14718,
+      -12311,
+      -11693,
+      -25295,
+      -24617,
+      -24998,
+      -17414,
+      -786,
+      -6542
+    ]
+  },
+  {
+    "test_index": 41,
+    "filename": "test_image_041.txt",
+    "true_label": 1,
+    "golden_predicted_label": 7,
+    "logits": [
+      -10840,
+      -4431,
+      -8374,
+      -15757,
+      -27200,
+      -16870,
+      -41127,
+      -1666,
+      -12089,
+      -15940
+    ]
+  },
+  {
+    "test_index": 42,
+    "filename": "test_image_042.txt",
+    "true_label": 7,
+    "golden_predicted_label": 6,
+    "logits": [
+      -3601,
+      -18147,
+      -14470,
+      -26933,
+      -7896,
+      -106,
+      6625,
+      -25415,
+      -16407,
+      -26227
+    ]
+  },
+  {
+    "test_index": 43,
+    "filename": "test_image_043.txt",
+    "true_label": 4,
+    "golden_predicted_label": 3,
+    "logits": [
+      -31287,
+      -14718,
+      -10406,
+      6214,
+      -14754,
+      -31094,
+      -25760,
+      366,
+      -5612,
+      -1843
+    ]
+  },
+  {
+    "test_index": 44,
+    "filename": "test_image_044.txt",
+    "true_label": 2,
+    "golden_predicted_label": 2,
+    "logits": [
+      8718,
+      -6717,
+      19439,
+      -28838,
+      -22374,
+      -29824,
+      -22458,
+      -8905,
+      -2564,
+      -40578
+    ]
+  },
+  {
+    "test_index": 45,
+    "filename": "test_image_045.txt",
+    "true_label": 3,
+    "golden_predicted_label": 9,
+    "logits": [
+      -7792,
+      -12305,
+      -14724,
+      -11058,
+      -18818,
+      -29189,
+      -8488,
+      -14620,
+      357,
+      570
+    ]
+  },
+  {
+    "test_index": 46,
+    "filename": "test_image_046.txt",
+    "true_label": 5,
+    "golden_predicted_label": 8,
+    "logits": [
+      -15031,
+      -10273,
+      -18915,
+      -12582,
+      -31518,
+      -27157,
+      -40238,
+      -2301,
+      1500,
+      570
+    ]
+  },
+  {
+    "test_index": 47,
+    "filename": "test_image_047.txt",
+    "true_label": 1,
+    "golden_predicted_label": 1,
+    "logits": [
+      -29128,
+      4713,
+      -22598,
+      -1025,
+      -17675,
+      -29824,
+      -16362,
+      -15,
+      -10946,
+      62
+    ]
+  },
+  {
+    "test_index": 48,
+    "filename": "test_image_048.txt",
+    "true_label": 2,
+    "golden_predicted_label": 2,
+    "logits": [
+      4273,
+      -21957,
+      11184,
+      -23123,
+      -28470,
+      -34777,
+      -29697,
+      -3444,
+      7342,
+      -20258
+    ]
+  },
+  {
+    "test_index": 49,
+    "filename": "test_image_049.txt",
+    "true_label": 4,
+    "golden_predicted_label": 8,
+    "logits": [
+      -45,
+      -19798,
+      3945,
+      -16265,
+      -20596,
+      -29824,
+      -24236,
+      2525,
+      15724,
+      -2986
+    ]
+  },
+  {
+    "test_index": 50,
+    "filename": "test_image_050.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -16555,
+      -3669,
+      10295,
+      -4454,
+      -30248,
+      -18902,
+      -14965,
+      -17541,
+      -6374,
+      -39816
+    ]
+  },
+  {
+    "test_index": 51,
+    "filename": "test_image_051.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      3384,
+      -18274,
+      12454,
+      -16011,
+      -32026,
+      -35412,
+      -29316,
+      6843,
+      12041,
+      -12638
+    ]
+  },
+  {
+    "test_index": 52,
+    "filename": "test_image_052.txt",
+    "true_label": 3,
+    "golden_predicted_label": 7,
+    "logits": [
+      6686,
+      -27037,
+      2294,
+      -27441,
+      -23136,
+      -18902,
+      -18775,
+      14844,
+      3405,
+      -15940
+    ]
+  },
+  {
+    "test_index": 53,
+    "filename": "test_image_053.txt",
+    "true_label": 5,
+    "golden_predicted_label": 5,
+    "logits": [
+      -3347,
+      -5447,
+      -13327,
+      -26806,
+      -26819,
+      -1757,
+      -18394,
+      -5476,
+      -15899,
+      -28386
+    ]
+  },
+  {
+    "test_index": 54,
+    "filename": "test_image_054.txt",
+    "true_label": 5,
+    "golden_predicted_label": 7,
+    "logits": [
+      -4998,
+      -16877,
+      -6342,
+      -16519,
+      -38884,
+      -18013,
+      -45699,
+      13066,
+      -3834,
+      -4002
+    ]
+  },
+  {
+    "test_index": 55,
+    "filename": "test_image_055.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      3003,
+      -26402,
+      11819,
+      -11058,
+      -35328,
+      -10901,
+      -15981,
+      -1158,
+      -5739,
+      -15686
+    ]
+  },
+  {
+    "test_index": 56,
+    "filename": "test_image_056.txt",
+    "true_label": 0,
+    "golden_predicted_label": 9,
+    "logits": [
+      -7284,
+      -17004,
+      -20312,
+      -21599,
+      -15770,
+      -23982,
+      -12552,
+      -5857,
+      -13613,
+      -4637
+    ]
+  },
+  {
+    "test_index": 57,
+    "filename": "test_image_057.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      3257,
+      -22211,
+      7374,
+      -15122,
+      -19072,
+      -8234,
+      -13314,
+      -1539,
+      -15391,
+      -50103
+    ]
+  },
+  {
+    "test_index": 58,
+    "filename": "test_image_058.txt",
+    "true_label": 1,
+    "golden_predicted_label": 4,
+    "logits": [
+      -9570,
+      -9130,
+      -13708,
+      -11312,
+      -149,
+      -23982,
+      -11536,
+      -17922,
+      -21868,
+      -9463
+    ]
+  },
+  {
+    "test_index": 59,
+    "filename": "test_image_059.txt",
+    "true_label": 9,
+    "golden_predicted_label": 2,
+    "logits": [
+      -5379,
+      -7733,
+      27694,
+      -12201,
+      -30248,
+      -26395,
+      -25252,
+      -6619,
+      7469,
+      -37784
+    ]
+  },
+  {
+    "test_index": 60,
+    "filename": "test_image_060.txt",
+    "true_label": 5,
+    "golden_predicted_label": 5,
+    "logits": [
+      -22778,
+      -12051,
+      -16883,
+      -24520,
+      -18437,
+      910,
+      -28046,
+      -2301,
+      -19328,
+      -19369
+    ]
+  },
+  {
+    "test_index": 61,
+    "filename": "test_image_061.txt",
+    "true_label": 7,
+    "golden_predicted_label": 0,
+    "logits": [
+      5289,
+      -25767,
+      -11930,
+      -20710,
+      -14754,
+      3323,
+      2688,
+      -20716,
+      -11581,
+      -31815
+    ]
+  },
+  {
+    "test_index": 62,
+    "filename": "test_image_062.txt",
+    "true_label": 8,
+    "golden_predicted_label": 2,
+    "logits": [
+      5162,
+      2300,
+      14867,
+      -21853,
+      -15389,
+      -41000,
+      -10012,
+      -2936,
+      -2183,
+      -46166
+    ]
+  },
+  {
+    "test_index": 63,
+    "filename": "test_image_063.txt",
+    "true_label": 9,
+    "golden_predicted_label": 7,
+    "logits": [
+      -4998,
+      -29196,
+      -627,
+      -35823,
+      -18437,
+      -22331,
+      -12933,
+      1255,
+      -5358,
+      -65
+    ]
+  },
+  {
+    "test_index": 64,
+    "filename": "test_image_064.txt",
+    "true_label": 3,
+    "golden_predicted_label": 2,
+    "logits": [
+      1733,
+      -11162,
+      9914,
+      -24774,
+      -28978,
+      -40365,
+      -23093,
+      -13096,
+      9247,
+      -28132
+    ]
+  },
+  {
+    "test_index": 65,
+    "filename": "test_image_065.txt",
+    "true_label": 7,
+    "golden_predicted_label": 0,
+    "logits": [
+      -7030,
+      -9257,
+      -14597,
+      -29727,
+      -24279,
+      -10012,
+      -26522,
+      -12842,
+      -17169,
+      -18099
+    ]
+  },
+  {
+    "test_index": 66,
+    "filename": "test_image_066.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -7482,
+      -15947,
+      8004,
+      -21180,
+      -6093,
+      -30422,
+      -14036,
+      -10061,
+      -603,
+      -18365
+    ]
+  },
+  {
+    "test_index": 67,
+    "filename": "test_image_067.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      1225,
+      -28180,
+      13724,
+      -4327,
+      -34566,
+      -19664,
+      -8361,
+      -23891,
+      9501,
+      -16702
+    ]
+  },
+  {
+    "test_index": 68,
+    "filename": "test_image_068.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -3347,
+      -25132,
+      13470,
+      -11693,
+      -26819,
+      -3027,
+      -28554,
+      -2555,
+      -8152,
+      -44388
+    ]
+  },
+  {
+    "test_index": 69,
+    "filename": "test_image_069.txt",
+    "true_label": 3,
+    "golden_predicted_label": 8,
+    "logits": [
+      -19730,
+      -12940,
+      -16248,
+      -7248,
+      -28978,
+      -22331,
+      -26395,
+      -9540,
+      1119,
+      -1462
+    ]
+  },
+  {
+    "test_index": 70,
+    "filename": "test_image_070.txt",
+    "true_label": 0,
+    "golden_predicted_label": 7,
+    "logits": [
+      -1950,
+      -9130,
+      1405,
+      -17662,
+      -43837,
+      -21188,
+      -29443,
+      2779,
+      -2183,
+      -14670
+    ]
+  },
+  {
+    "test_index": 71,
+    "filename": "test_image_071.txt",
+    "true_label": 7,
+    "golden_predicted_label": 0,
+    "logits": [
+      4019,
+      -19798,
+      -2151,
+      -17154,
+      -20469,
+      -10901,
+      -10139,
+      -17541,
+      -14121,
+      -31180
+    ]
+  },
+  {
+    "test_index": 72,
+    "filename": "test_image_072.txt",
+    "true_label": 0,
+    "golden_predicted_label": 7,
+    "logits": [
+      -7284,
+      -7606,
+      5977,
+      -24012,
+      -32153,
+      -26141,
+      -36809,
+      14844,
+      -18312,
+      -13527
+    ]
+  },
+  {
+    "test_index": 73,
+    "filename": "test_image_073.txt",
+    "true_label": 2,
+    "golden_predicted_label": 0,
+    "logits": [
+      8591,
+      -15353,
+      -6596,
+      -20964,
+      -29486,
+      -22585,
+      -11663,
+      -4714,
+      -9041,
+      -14543
+    ]
+  },
+  {
+    "test_index": 74,
+    "filename": "test_image_074.txt",
+    "true_label": 9,
+    "golden_predicted_label": 3,
+    "logits": [
+      -17190,
+      -6971,
+      -18407,
+      -5851,
+      -9293,
+      -14711,
+      -6583,
+      -21224,
+      -16661,
+      -8066
+    ]
+  },
+  {
+    "test_index": 75,
+    "filename": "test_image_075.txt",
+    "true_label": 1,
+    "golden_predicted_label": 9,
+    "logits": [
+      717,
+      -10146,
+      -14089,
+      -18551,
+      -22247,
+      -21696,
+      -3154,
+      -21605,
+      -18693,
+      11365
+    ]
+  },
+  {
+    "test_index": 76,
+    "filename": "test_image_076.txt",
+    "true_label": 7,
+    "golden_predicted_label": 5,
+    "logits": [
+      2368,
+      -25513,
+      -19169,
+      -14106,
+      -18945,
+      3196,
+      -995,
+      -13223,
+      -5612,
+      -24957
+    ]
+  },
+  {
+    "test_index": 77,
+    "filename": "test_image_077.txt",
+    "true_label": 3,
+    "golden_predicted_label": 8,
+    "logits": [
+      -19730,
+      -12940,
+      -16248,
+      -7248,
+      -28978,
+      -22331,
+      -26395,
+      -9540,
+      1119,
+      -1462
+    ]
+  },
+  {
+    "test_index": 78,
+    "filename": "test_image_078.txt",
+    "true_label": 2,
+    "golden_predicted_label": 8,
+    "logits": [
+      -299,
+      -19290,
+      -14089,
+      -19821,
+      -34820,
+      -17378,
+      -25506,
+      -5984,
+      -24,
+      -6415
+    ]
+  },
+  {
+    "test_index": 79,
+    "filename": "test_image_079.txt",
+    "true_label": 9,
+    "golden_predicted_label": 8,
+    "logits": [
+      -21762,
+      -9765,
+      -13073,
+      -5089,
+      -31137,
+      -9885,
+      -25506,
+      -20843,
+      -1040,
+      -18099
+    ]
+  },
+  {
+    "test_index": 80,
+    "filename": "test_image_080.txt",
+    "true_label": 7,
+    "golden_predicted_label": 9,
+    "logits": [
+      -4998,
+      -18020,
+      -28313,
+      -26806,
+      -17929,
+      -10520,
+      -5440,
+      -10556,
+      -4596,
+      -4383
+    ]
+  },
+  {
+    "test_index": 81,
+    "filename": "test_image_081.txt",
+    "true_label": 7,
+    "golden_predicted_label": 2,
+    "logits": [
+      -17317,
+      -14337,
+      -9517,
+      -17408,
+      -24279,
+      -9885,
+      -26395,
+      -17541,
+      -14121,
+      -25846
+    ]
+  },
+  {
+    "test_index": 82,
+    "filename": "test_image_082.txt",
+    "true_label": 6,
+    "golden_predicted_label": 8,
+    "logits": [
+      -11729,
+      -31355,
+      2548,
+      -5724,
+      -27454,
+      -27030,
+      -25887,
+      -523,
+      18264,
+      -5653
+    ]
+  },
+  {
+    "test_index": 83,
+    "filename": "test_image_083.txt",
+    "true_label": 2,
+    "golden_predicted_label": 8,
+    "logits": [
+      1860,
+      -20179,
+      7247,
+      -18678,
+      -32153,
+      -32491,
+      -31094,
+      4430,
+      9247,
+      -15178
+    ]
+  },
+  {
+    "test_index": 84,
+    "filename": "test_image_084.txt",
+    "true_label": 7,
+    "golden_predicted_label": 0,
+    "logits": [
+      -3093,
+      -9130,
+      -5453,
+      -31505,
+      -20469,
+      -15219,
+      -23347,
+      -18303,
+      -16280,
+      -20639
+    ]
+  },
+  {
+    "test_index": 85,
+    "filename": "test_image_085.txt",
+    "true_label": 8,
+    "golden_predicted_label": 7,
+    "logits": [
+      -11729,
+      -17004,
+      -17264,
+      -14868,
+      -16659,
+      -3281,
+      -19537,
+      747,
+      -10184,
+      -15178
+    ]
+  },
+  {
+    "test_index": 86,
+    "filename": "test_image_086.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -17317,
+      395,
+      9914,
+      -11693,
+      -23136,
+      -12933,
+      -12806,
+      -15636,
+      -5866,
+      -46928
+    ]
+  },
+  {
+    "test_index": 87,
+    "filename": "test_image_087.txt",
+    "true_label": 7,
+    "golden_predicted_label": 6,
+    "logits": [
+      -10586,
+      -19925,
+      -20439,
+      -22869,
+      -18056,
+      -21696,
+      -7091,
+      -25288,
+      -8152,
+      -11622
+    ]
+  },
+  {
+    "test_index": 88,
+    "filename": "test_image_088.txt",
+    "true_label": 3,
+    "golden_predicted_label": 8,
+    "logits": [
+      -4871,
+      -7352,
+      10422,
+      -10169,
+      -29994,
+      -37190,
+      -8234,
+      2017,
+      11660,
+      -23687
+    ]
+  },
+  {
+    "test_index": 89,
+    "filename": "test_image_089.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      -1188,
+      -7225,
+      17153,
+      -21853,
+      -40535,
+      -24998,
+      -10774,
+      5192,
+      3532,
+      -22290
+    ]
+  },
+  {
+    "test_index": 90,
+    "filename": "test_image_090.txt",
+    "true_label": 1,
+    "golden_predicted_label": 9,
+    "logits": [
+      -26080,
+      -10400,
+      -21201,
+      626,
+      -17675,
+      -25633,
+      -25887,
+      -2809,
+      -6882,
+      10857
+    ]
+  },
+  {
+    "test_index": 91,
+    "filename": "test_image_091.txt",
+    "true_label": 3,
+    "golden_predicted_label": 9,
+    "logits": [
+      -19349,
+      -3923,
+      -13073,
+      -9026,
+      -22501,
+      -22331,
+      -13695,
+      -3063,
+      -17296,
+      -2732
+    ]
+  },
+  {
+    "test_index": 92,
+    "filename": "test_image_092.txt",
+    "true_label": 6,
+    "golden_predicted_label": 2,
+    "logits": [
+      -3347,
+      -26529,
+      17915,
+      -12709,
+      -38503,
+      -18394,
+      -8742,
+      -5222,
+      11279,
+      -11749
+    ]
+  },
+  {
+    "test_index": 93,
+    "filename": "test_image_093.txt",
+    "true_label": 9,
+    "golden_predicted_label": 3,
+    "logits": [
+      -24048,
+      141,
+      -10025,
+      5706,
+      -35963,
+      -7726,
+      -25760,
+      -19192,
+      -13359,
+      -31434
+    ]
+  },
+  {
+    "test_index": 94,
+    "filename": "test_image_094.txt",
+    "true_label": 3,
+    "golden_predicted_label": 9,
+    "logits": [
+      -26080,
+      -10400,
+      -21201,
+      626,
+      -17675,
+      -25633,
+      -25887,
+      -2809,
+      -6882,
+      10857
+    ]
+  },
+  {
+    "test_index": 95,
+    "filename": "test_image_095.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -18206,
+      -11035,
+      -11041,
+      -4581,
+      -28851,
+      -25252,
+      -24617,
+      -7127,
+      3913,
+      1078
+    ]
+  },
+  {
+    "test_index": 96,
+    "filename": "test_image_096.txt",
+    "true_label": 4,
+    "golden_predicted_label": 2,
+    "logits": [
+      -15031,
+      5475,
+      24519,
+      -13344,
+      -25549,
+      -27792,
+      -26141,
+      1128,
+      -16788,
+      -46420
+    ]
+  },
+  {
+    "test_index": 97,
+    "filename": "test_image_097.txt",
+    "true_label": 1,
+    "golden_predicted_label": 8,
+    "logits": [
+      -6903,
+      -15988,
+      -15994,
+      -18170,
+      -15262,
+      -28554,
+      -8869,
+      -24907,
+      -4342,
+      -7050
+    ]
+  },
+  {
+    "test_index": 98,
+    "filename": "test_image_098.txt",
+    "true_label": 7,
+    "golden_predicted_label": 8,
+    "logits": [
+      -13761,
+      -14210,
+      -16883,
+      -6994,
+      -19834,
+      -5567,
+      -17251,
+      -10429,
+      992,
+      -12511
+    ]
+  },
+  {
+    "test_index": 99,
+    "filename": "test_image_099.txt",
+    "true_label": 6,
+    "golden_predicted_label": 7,
+    "logits": [
+      9607,
+      -7860,
+      4453,
+      -25790,
+      -36090,
+      -13060,
+      -29951,
+      17384,
+      -10311,
+      -573
+    ]
+  },
+  {
+    "test_index": 100,
+    "filename": "test_image_100.txt",
+    "true_label": 9,
+    "golden_predicted_label": 8,
+    "logits": [
+      -7538,
+      -23608,
+      7755,
+      -5343,
+      -35963,
+      -28427,
+      -13695,
+      -12334,
+      23090,
+      -14797
+    ]
+  }
+]
